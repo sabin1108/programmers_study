@@ -16,5 +16,14 @@
     "status": "passed",
     "path": "programmers/연습문제/[Lv2][131127] 할인 행사",
     "lastRun": "2026-12-29T10:28:16.168Z"
+  },
+  {
+    "lessonId": "12949",
+    "title": "행렬의 곱셈",
+    "level": "2",
+    "category": "연습문제",
+    "status": "passed",
+    "path": "programmers/연습문제/[Lv2][12949] 행렬의 곱셈",
+    "lastRun": "2026-12-30T09:33:53.075Z"
   }
 ]
